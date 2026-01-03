@@ -8,8 +8,9 @@ Developers use Laravel for its elegant syntax, built-in features (like authentic
 
 3/ What is the difference between Laravel and plain PHP?
 
-PHP is the foundational programming language, while Laravel is a powerful framework built using PHP that provides a structured, feature-rich toolkit for building modern applications efficiently
+PHP is a programming language.
 
+Laravel is a framework built using PHP.
 
 4/ List at least 5 key features of Laravel.
 
@@ -20,4 +21,5 @@ Artisan CLI
 Built-in Authentication and Authorization
 
 5/ What is Composer, and why does Laravel depend on it?
+
 Composer is the de facto dependency manager for PHP, a tool that automates the process of incorporating and managing external libraries and packages within a project
