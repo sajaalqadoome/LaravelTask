@@ -1,0 +1,23 @@
+1/ what is Laravel ?
+is a free, open-source PHP web framework known for its elegant syntax, providing tools and structure for building modern web applications following the Model-View-Controller (MVC) pattern, simplifying common tasks like routing, authentication, and sessions, and offering a robust ecosystem for both front-end and back-end development. It aims to make web development an enjoyable and creative process by handling boilerplate code, allowing developers to focus on core application logic and features. 
+
+2/ Why do developers use Laravel?
+
+Developers use Laravel for its elegant syntax, built-in features (like authentication, routing, caching, sessions), and adherence to design patterns (MVC), which significantly speeds up web development and reduces boilerplate code for building robust, scalable, and maintainable applications, backed by a large, active community and excellent
+
+
+3/ What is the difference between Laravel and plain PHP?
+
+PHP is the foundational programming language, while Laravel is a powerful framework built using PHP that provides a structured, feature-rich toolkit for building modern applications efficiently
+
+
+4/ List at least 5 key features of Laravel.
+
+Eloquent ORM
+MVC Architecture Support
+Blade Templating Engine
+Artisan CLI
+Built-in Authentication and Authorization
+
+5/ What is Composer, and why does Laravel depend on it?
+Composer is the de facto dependency manager for PHP, a tool that automates the process of incorporating and managing external libraries and packages within a project
